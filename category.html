@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category — NOVA Botanicals</title>
+  <meta name="description" content="Browse NOVA botanical essentials by category.">
+  <meta name="theme-color" content="#19372D">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="category" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 flex flex-col gap-8 md:gap-12 pb-16">
+    <!-- Category hero -->
+    <section class="bg-surface-container-high border-b border-outline">
+      <div class="container-page py-8 md:py-14 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+        <div class="lg:col-span-5 flex flex-col gap-3 md:gap-4">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-sm text-on-surface-variant">
+            <a href="index.html" class="hover:text-primary">Home</a><span aria-hidden="true">/</span>
+            <a href="shop.html" class="hover:text-primary">Shop</a><span aria-hidden="true">/</span>
+            <span id="cat-crumb" class="text-on-surface" aria-current="page"></span>
+          </nav>
+          <span id="cat-eyebrow" class="eyebrow"></span>
+          <h1 id="cat-title" class="h-page"></h1>
+          <p id="cat-blurb" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty"></p>
+          <div class="flex items-center gap-4 pt-1 font-label text-label-sm text-on-surface-variant">
+            <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">eco</span>Small batch</span>
+            <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">local_shipping</span>Ships in 24h</span>
+          </div>
+        </div>
+        <div class="lg:col-span-7">
+          <img id="cat-banner" src="assets/images/banner-studio.jpg" alt="" class="w-full h-44 md:h-80 object-cover rounded-lg border border-outline">
+        </div>
+      </div>
+    </section>
+
+    <div class="container-page flex flex-col gap-6">
+      <!-- Sub-navigation pills -->
+      <nav aria-label="Categories" id="cat-pills" class="flex gap-2 overflow-x-auto no-scrollbar -mx-4 px-4 md:mx-0 md:px-0"></nav>
+
+      <div class="flex items-center justify-between gap-3 border-b border-outline pb-4">
+        <span id="product-count" class="font-label text-label-sm text-on-surface-variant tabular-nums" aria-live="polite"></span>
+        <div class="flex items-center gap-2">
+          <label class="inline-flex items-center gap-2 font-label text-label-sm text-on-surface cursor-pointer mr-2">
+            <input id="instock-toggle" type="checkbox" class="checkbox">In stock
+          </label>
+          <label for="sort-select" class="sr-only">Sort by</label>
+          <select id="sort-select" class="bg-surface-container border border-outline-strong rounded-full pl-4 pr-9 py-2 font-label text-label-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="newest">Newest</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+    </div>
+
+    <!-- Cross-sell band -->
+    <section class="container-page">
+      <div class="card p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <span class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined" aria-hidden="true">redeem</span></span>
+          <div><p class="font-title text-title-lg">Looking for a gift?</p><p class="font-body text-body-md text-on-surface-variant">Hand-wrapped sets with a free handwritten note.</p></div>
+        </div>
+        <a href="category.html?c=gifting" class="btn-primary">Shop Gift Sets</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA — Botanical Lifestyle &amp; Personal Care, Made in Mumbai</title>
+  <meta name="description" content="Small-batch skin rituals, cold-pressed body oils and hand-poured home scents crafted in our Mumbai studio.">
+  <meta name="theme-color" content="#19372D">
+  <meta property="og:title" content="NOVA Botanicals">
+  <meta property="og:description" content="Beauty in everyday moments. Small-batch botanical essentials from Mumbai.">
+  <meta property="og:image" content="assets/images/banner-studio.jpg">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="home" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 flex flex-col gap-14 md:gap-20 pb-16 md:pb-20">
+
+    <!-- HERO -->
+    <section class="container-page pt-5 md:pt-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">
+        <div class="lg:col-span-5 order-2 lg:order-1 flex flex-col items-start gap-4 md:gap-5">
+          <span class="chip-neutral">Botanical Lifestyle</span>
+          <h1 class="h-display uppercase">Beauty in everyday moments.</h1>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-variant max-w-md text-pretty">
+            Thoughtfully selected essentials made for the way you live — small-batch skin rituals, cold-pressed body oils and hand-poured home scents from our Mumbai studio.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto pt-1">
+            <a href="shop.html" class="btn-primary btn-lg w-full sm:w-auto">Discover the Collection</a>
+            <a href="about.html" class="btn-secondary btn-lg w-full sm:w-auto">Our Story</a>
+          </div>
+          <div class="flex items-center gap-4 pt-3">
+            <div class="flex -space-x-2">
+              <img src="assets/images/rosewater-oat-cleanser.jpg" alt="" class="w-9 h-9 rounded-full object-cover border-2 border-surface">
+              <img src="assets/images/shea-kokum-butter-balm.jpg" alt="" class="w-9 h-9 rounded-full object-cover border-2 border-surface">
+              <img src="assets/images/hinoki-cedarwood-candle.jpg" alt="" class="w-9 h-9 rounded-full object-cover border-2 border-surface">
+            </div>
+            <p class="font-label text-label-sm text-on-surface-variant"><b class="text-on-surface">4.9 ★</b> from 2,400+ verified reviews</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 order-1 lg:order-2 relative">
+          <div class="rounded-xl overflow-hidden border border-outline bg-surface-container-low">
+            <img src="assets/images/vetiver-neroli-body-oil.jpg" alt="Vetiver &amp; Neroli Body Oil on a travertine plinth" class="w-full h-64 sm:h-[420px] lg:h-[580px] object-cover" fetchpriority="high">
+          </div>
+          <!-- floating product card -->
+          <div class="hidden sm:flex absolute left-4 bottom-4 lg:-left-10 lg:bottom-10 card shadow-xl p-3 pr-4 items-center gap-3 animate-fade-up">
+            <img src="assets/images/vetiver-neroli-body-oil-detail.jpg" alt="" class="w-14 h-16 rounded-sm object-cover">
+            <div class="flex flex-col">
+              <span class="chip-accent !px-2 !py-0.5 self-start mb-1">Bestseller</span>
+              <span class="font-title text-title-md">Vetiver &amp; Neroli Body Oil</span>
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums">₹1,650 · 100 ml</span>
+            </div>
+            <button type="button" data-add="vetiver-neroli-body-oil" data-icon-only class="ml-2 w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center hover:bg-secondary" aria-label="Add Vetiver &amp; Neroli Body Oil to bag"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USP STRIP -->
+    <section class="container-page">
+      <ul class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+        <li class="card p-4 md:p-5 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_shipping</span></span><div><p class="font-title text-title-md">Free shipping</p><p class="font-label text-label-sm text-on-surface-variant">On orders above ₹1,499</p></div></li>
+        <li class="card p-4 md:p-5 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">eco</span></span><div><p class="font-title text-title-md">Plastic-free</p><p class="font-label text-label-sm text-on-surface-variant">Glass, clay &amp; paper only</p></div></li>
+        <li class="card p-4 md:p-5 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">cruelty_free</span></span><div><p class="font-title text-title-md">Cruelty-free</p><p class="font-label text-label-sm text-on-surface-variant">Never tested on animals</p></div></li>
+        <li class="card p-4 md:p-5 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">autorenew</span></span><div><p class="font-title text-title-md">30-day returns</p><p class="font-label text-label-sm text-on-surface-variant">Easy, no-fuss pickups</p></div></li>
+      </ul>
+    </section>
+
+    <!-- SHOP BY COLLECTION -->
+    <section id="collections" class="container-page flex flex-col gap-6 scroll-mt-24">
+      <div class="flex items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <span class="eyebrow">Curated edits</span>
+          <h2 class="h-section">Shop by Collection</h2>
+        </div>
+        <a href="shop.html" class="btn-link hidden sm:inline">View all products</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+        <a href="category.html?c=everyday" class="group card overflow-hidden flex md:flex-col items-center md:items-stretch gap-4 md:gap-0 p-3 md:p-0">
+          <div class="w-20 h-24 md:w-full md:h-auto md:aspect-[4/5] overflow-hidden rounded-sm md:rounded-none shrink-0"><img src="assets/images/rosewater-oat-cleanser.jpg" alt="Everyday Essentials" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter"></div>
+          <div class="md:p-5 flex-1 flex items-center justify-between gap-2"><div><span class="font-title text-title-md md:text-title-lg block">Everyday Essentials</span><span class="font-body text-body-md text-on-surface-variant">Cleansers &amp; daily mists</span></div><span class="material-symbols-outlined text-[20px] text-primary group-hover:translate-x-1 transition-transform" aria-hidden="true">arrow_forward</span></div>
+        </a>
+        <a href="category.html?c=signature" class="group card overflow-hidden flex md:flex-col items-center md:items-stretch gap-4 md:gap-0 p-3 md:p-0">
+          <div class="w-20 h-24 md:w-full md:h-auto md:aspect-[4/5] overflow-hidden rounded-sm md:rounded-none shrink-0"><img src="assets/images/vetiver-neroli-body-oil-mood.jpg" alt="Signature Collection" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter"></div>
+          <div class="md:p-5 flex-1 flex items-center justify-between gap-2"><div><span class="font-title text-title-md md:text-title-lg block">Signature Collection</span><span class="font-body text-body-md text-on-surface-variant">Restorative body oils</span></div><span class="material-symbols-outlined text-[20px] text-primary group-hover:translate-x-1 transition-transform" aria-hidden="true">arrow_forward</span></div>
+        </a>
+        <a href="category.html?c=new" class="group card overflow-hidden flex md:flex-col items-center md:items-stretch gap-4 md:gap-0 p-3 md:p-0">
+          <div class="w-20 h-24 md:w-full md:h-auto md:aspect-[4/5] overflow-hidden rounded-sm md:rounded-none shrink-0"><img src="assets/images/chamomile-clay-candle.jpg" alt="New Discoveries" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter"></div>
+          <div class="md:p-5 flex-1 flex items-center justify-between gap-2"><div><span class="font-title text-title-md md:text-title-lg block">New Discoveries</span><span class="font-body text-body-md text-on-surface-variant">Fresh from the studio</span></div><span class="material-symbols-outlined text-[20px] text-primary group-hover:translate-x-1 transition-transform" aria-hidden="true">arrow_forward</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- BESTSELLERS -->
+    <section id="bestsellers" class="container-page flex flex-col gap-6">
+      <div class="flex items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <span class="eyebrow">Loved by 2,400+ customers</span>
+          <h2 class="h-section">Bestsellers</h2>
+        </div>
+        <a href="category.html?c=bestsellers" class="btn-link">View All</a>
+      </div>
+      <div id="home-bestsellers" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+    </section>
+
+    <!-- SHOP BY RITUAL (categories) -->
+    <section class="container-page flex flex-col gap-6">
+      <div class="flex flex-col gap-2">
+        <span class="eyebrow">Find your ritual</span>
+        <h2 class="h-section">Shop by Category</h2>
+      </div>
+      <div id="home-categories" class="flex lg:grid lg:grid-cols-4 gap-3 md:gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory -mx-4 px-4 lg:mx-0 lg:px-0"></div>
+    </section>
+
+    <!-- BRAND STORY -->
+    <section id="our-story" class="bg-surface-container-high border-y border-outline">
+      <div class="container-page py-10 md:py-section grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center">
+        <img src="assets/images/banner-studio.jpg" alt="Inside the NOVA studio" loading="lazy" class="w-full h-56 md:h-[420px] object-cover rounded-md border border-outline">
+        <div class="flex flex-col gap-4">
+          <span class="eyebrow">Our studio</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase">Made with intention.</h2>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">Small-batch formulations crafted in Mumbai with ethically harvested Indian botanicals — Kannauj vetiver, Konkan kokum, Himalayan cedarwood. Every bottle is filled, labelled and wrapped by hand.</p>
+          <dl class="grid grid-cols-3 gap-4 py-2">
+            <div><dt class="font-label text-label-sm text-on-surface-variant">Botanicals</dt><dd class="font-headline text-headline-md tabular-nums">38</dd></div>
+            <div><dt class="font-label text-label-sm text-on-surface-variant">Batch size</dt><dd class="font-headline text-headline-md tabular-nums">200</dd></div>
+            <div><dt class="font-label text-label-sm text-on-surface-variant">Plastic</dt><dd class="font-headline text-headline-md tabular-nums">0 g</dd></div>
+          </dl>
+          <a href="about.html" class="btn-primary self-start">Read Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="container-page flex flex-col gap-6">
+      <div class="flex flex-col gap-2 items-center text-center">
+        <span class="eyebrow">Kind words</span>
+        <h2 class="h-section">From our community</h2>
+      </div>
+      <div id="home-reviews" class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6"></div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="container-page">
+      <div class="bg-secondary text-on-secondary rounded-lg px-6 py-10 md:px-14 md:py-14 grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+        <div class="flex flex-col gap-2">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg">Join the NOVA Circle</h2>
+          <p class="font-body text-body-md text-primary-container">Early access to new batches, slow-living notes and <b class="text-on-secondary">10% off</b> your first order.</p>
+        </div>
+        <form id="newsletter-form" class="flex flex-col gap-2" novalidate>
+          <div class="field flex-1">
+            <label for="nl-email" class="sr-only">Email address</label>
+            <div class="flex flex-col sm:flex-row gap-3">
+              <input id="nl-email" type="email" required placeholder="Your email address" class="input rounded-full !bg-surface flex-1" data-required="Please enter your email.">
+              <button type="submit" class="btn-accent btn-lg">Subscribe</button>
+            </div>
+          </div>
+          <p class="font-label text-label-sm text-primary-container">No spam. Unsubscribe anytime.</p>
+        </form>
+        <div id="newsletter-success" hidden class="flex items-center gap-3 bg-primary rounded-md p-4">
+          <span class="material-symbols-outlined icon-fill text-[24px] text-primary-container" aria-hidden="true">mark_email_read</span>
+          <p class="font-body text-body-md">You’re in! Use code <b class="font-mono">NOVA10</b> for 10% off your first order.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

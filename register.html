@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — NOVA Botanicals</title>
+  <meta name="description" content="Create your NOVA account.">
+  <meta name="theme-color" content="#19372D">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="register" data-nav="account" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-14">
+    <div class="grid grid-cols-1 lg:grid-cols-2 card overflow-hidden max-w-5xl mx-auto">
+      <div class="p-6 sm:p-10 lg:p-12 flex flex-col gap-6 order-2 lg:order-1">
+        <div class="flex flex-col gap-2">
+          <h1 class="h-page">Create your account</h1>
+          <p class="font-body text-body-md text-on-surface-variant">Join the NOVA Circle and get <b class="text-on-surface">10% off</b> your first order.</p>
+        </div>
+
+        <form id="register-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4" novalidate>
+          <div class="field"><label for="reg-first" class="field-label">First name</label><input id="reg-first" type="text" required autocomplete="given-name" placeholder="Ananya" class="input"></div>
+          <div class="field"><label for="reg-last" class="field-label">Last name</label><input id="reg-last" type="text" required autocomplete="family-name" placeholder="Deshmukh" class="input"></div>
+          <div class="field sm:col-span-2"><label for="reg-email" class="field-label">Email</label><input id="reg-email" type="email" required autocomplete="email" placeholder="name@domain.in" class="input"></div>
+          <div class="field sm:col-span-2"><label for="reg-phone" class="field-label">Mobile number <span class="text-on-surface-variant">(for delivery updates)</span></label><input id="reg-phone" type="tel" required autocomplete="tel" placeholder="+91 98204 51920" pattern="^(\+91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}$" data-pattern="Enter a 10-digit Indian mobile number." class="input tabular-nums"></div>
+          <div class="field sm:col-span-2">
+            <label for="reg-password" class="field-label">Password</label>
+            <div class="relative">
+              <input id="reg-password" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" class="input pr-12">
+              <button type="button" data-toggle-password="reg-password" class="absolute right-1 top-1/2 -translate-y-1/2 icon-btn w-9 h-9" aria-label="Show password"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span></button>
+            </div>
+            <div class="flex items-center gap-2 mt-1" aria-live="polite">
+              <div class="flex-1 grid grid-cols-4 gap-1" id="pw-meter"><span class="h-1 rounded-full bg-outline"></span><span class="h-1 rounded-full bg-outline"></span><span class="h-1 rounded-full bg-outline"></span><span class="h-1 rounded-full bg-outline"></span></div>
+              <span id="pw-label" class="font-label text-label-sm text-on-surface-variant w-16 text-right"></span>
+            </div>
+            <p class="field-hint">Use 8+ characters with a mix of letters, numbers &amp; symbols.</p>
+          </div>
+          <div class="field sm:col-span-2"><label for="reg-confirm" class="field-label">Confirm password</label><input id="reg-confirm" type="password" required data-match="#reg-password" autocomplete="new-password" class="input"></div>
+          <div class="field sm:col-span-2 gap-3">
+            <label class="inline-flex items-start gap-2.5 cursor-pointer font-body text-body-md"><input type="checkbox" checked class="checkbox mt-0.5">Email me new batches, rituals &amp; exclusive offers.</label>
+            <label class="inline-flex items-start gap-2.5 cursor-pointer font-body text-body-md"><input id="reg-terms" type="checkbox" required class="checkbox mt-0.5"><span>I agree to the <a href="terms.html" class="text-primary underline underline-offset-4">Terms</a> and <a href="privacy.html" class="text-primary underline underline-offset-4">Privacy Policy</a>.</span></label>
+          </div>
+          <button type="submit" class="btn-primary btn-lg w-full sm:col-span-2 mt-1">Create Account</button>
+        </form>
+
+        <p class="font-body text-body-md text-on-surface-variant text-center">Already have an account? <a href="login.html" class="text-primary font-medium underline underline-offset-4">Sign in</a></p>
+      </div>
+
+      <div class="relative order-1 lg:order-2 h-40 lg:h-auto">
+        <img src="assets/images/ritual-edit-gift-box.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 via-secondary/20 to-transparent"></div>
+        <div class="absolute bottom-0 inset-x-0 p-6 lg:p-10 text-on-secondary hidden sm:flex flex-col gap-2">
+          <span class="chip-accent self-start">Welcome gift</span>
+          <p class="font-headline text-headline-md">10% off + a free mini oil on your first order above ₹2,999.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

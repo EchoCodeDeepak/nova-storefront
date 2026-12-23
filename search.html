@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Results — NOVA Botanicals</title>
+  <meta name="description" content="Search NOVA botanical essentials.">
+  <meta name="theme-color" content="#19372D">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="search" data-nav="shop" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-12 flex flex-col gap-6 md:gap-8">
+    <div class="flex flex-col gap-4 border-b border-outline pb-6">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-sm text-on-surface-variant">
+        <a href="index.html" class="hover:text-primary">Home</a><span aria-hidden="true">/</span><span class="text-on-surface" aria-current="page">Search</span>
+      </nav>
+      <form id="search-page-form" action="search.html" role="search" class="relative max-w-2xl w-full">
+        <span class="material-symbols-outlined text-[22px] absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant" aria-hidden="true">search</span>
+        <input id="search-page-input" name="q" type="search" placeholder="Search oils, candles, cleansers…" class="input rounded-full pl-12 pr-28 py-3.5 text-body-lg" aria-label="Search products">
+        <button type="submit" class="btn-primary btn-sm absolute right-1.5 top-1/2 -translate-y-1/2">Search</button>
+      </form>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-2">
+        <h1 id="search-title" class="h-page"></h1>
+        <span id="product-count" class="font-label text-label-sm text-on-surface-variant tabular-nums" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div id="search-toolbar" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div id="search-cats" class="flex gap-2 overflow-x-auto no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0"></div>
+      <div class="flex items-center gap-2 shrink-0">
+        <label for="sort-select" class="font-label text-label-sm text-on-surface-variant">Sort by</label>
+        <select id="sort-select" class="bg-surface-container border border-outline-strong rounded-full pl-4 pr-9 py-2 font-label text-label-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          <option value="relevance">Relevance</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+
+    <!-- No results -->
+    <div id="no-results" hidden class="flex flex-col gap-10">
+      <div class="card px-6 py-12 md:py-16 flex flex-col items-center text-center gap-4">
+        <span class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-primary"><span class="material-symbols-outlined text-[30px]" aria-hidden="true">search_off</span></span>
+        <h2 class="font-headline text-headline-md">No matches found</h2>
+        <p class="font-body text-body-md text-on-surface-variant max-w-md">We couldn’t find anything for <b id="no-results-q" class="text-on-surface"></b>. Check the spelling or try one of these:</p>
+        <div class="flex flex-wrap justify-center gap-2">
+          <a href="search.html?q=oil" class="pill-toggle">Oil</a><a href="search.html?q=candle" class="pill-toggle">Candle</a><a href="search.html?q=cleanser" class="pill-toggle">Cleanser</a><a href="search.html?q=gift" class="pill-toggle">Gift</a><a href="search.html?q=rose" class="pill-toggle">Rose</a>
+        </div>
+      </div>
+      <section class="flex flex-col gap-5">
+        <h2 class="h-section">You might like</h2>
+        <div id="suggested-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

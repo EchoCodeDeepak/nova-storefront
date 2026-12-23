@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist — NOVA Botanicals</title>
+  <meta name="description" content="Your saved NOVA favourites.">
+  <meta name="theme-color" content="#19372D">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="wishlist" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-12 flex flex-col gap-6 md:gap-8">
+    <div class="flex flex-col gap-3 border-b border-outline pb-6">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-sm text-on-surface-variant">
+        <a href="index.html" class="hover:text-primary">Home</a><span aria-hidden="true">/</span><span class="text-on-surface" aria-current="page">Wishlist</span>
+      </nav>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <h1 class="h-page">Your Wishlist <span id="wish-count" class="font-body text-body-lg text-on-surface-variant"></span></h1>
+          <p class="font-body text-body-md text-on-surface-variant">Saved for later — we’ll let you know if anything here goes on offer or runs low.</p>
+        </div>
+        <div id="wish-actions" class="flex gap-2">
+          <button type="button" id="share-wishlist" class="btn-outline btn-sm"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">share</span>Share</button>
+          <button type="button" id="add-all" class="btn-primary btn-sm"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>Add all to bag</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="wishlist-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+    <div id="wishlist-empty" hidden></div>
+
+    <section id="wish-recs" class="border-t border-outline pt-10 flex flex-col gap-6">
+      <h2 class="h-section">Recommended for you</h2>
+      <div id="wish-recs-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

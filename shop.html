@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All — NOVA Botanicals</title>
+  <meta name="description" content="Shop all NOVA botanical essentials: skin rituals, body oils, home scents and gift sets.">
+  <meta name="theme-color" content="#19372D">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="shop" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-12 flex flex-col gap-6 md:gap-8">
+    <!-- Breadcrumb & intro -->
+    <div class="flex flex-col gap-3 border-b border-outline pb-6">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-sm text-on-surface-variant">
+        <a href="index.html" class="hover:text-primary">Home</a><span aria-hidden="true">/</span><span class="text-on-surface" aria-current="page">Shop All</span>
+      </nav>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <h1 class="h-page">All Botanical Essentials</h1>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">Small-batch skin rituals, cold-pressed body oils, and hand-poured home scents crafted in our Mumbai studio.</p>
+        </div>
+        <span id="product-count" class="font-label text-label-sm text-on-surface-variant tabular-nums" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="flex items-center justify-between gap-3">
+      <button id="filter-toggle-btn" type="button" class="lg:hidden btn-outline btn-sm" aria-controls="filter-drawer">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>Filters<span id="filter-count-badge" class="hidden min-w-5 h-5 px-1.5 rounded-full bg-primary text-on-primary text-[11px] items-center justify-center tabular-nums"></span>
+      </button>
+      <div id="active-filters" class="hidden lg:flex items-center gap-2 flex-wrap"></div>
+      <div class="flex items-center gap-2 ml-auto">
+        <label for="sort-select" class="font-label text-label-sm text-on-surface-variant hidden sm:inline">Sort by</label>
+        <select id="sort-select" class="bg-surface-container border border-outline-strong rounded-full pl-4 pr-9 py-2 font-label text-label-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="newest">Newest Arrivals</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+    </div>
+    <div id="active-filters-mobile" class="lg:hidden flex items-center gap-2 flex-wrap -mt-2"></div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Desktop filters -->
+      <aside id="filters-sidebar" class="hidden lg:flex lg:col-span-3 flex-col gap-6 card p-6 sticky top-28" aria-label="Product filters"></aside>
+
+      <!-- Grid -->
+      <div class="lg:col-span-9 flex flex-col gap-8">
+        <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-6 items-stretch"></div>
+        <div id="grid-end" class="flex flex-col items-center gap-3 pt-6 border-t border-outline"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile filter drawer -->
+  <div id="filter-overlay" class="overlay" data-close-filters></div>
+  <aside id="filter-drawer" class="drawer drawer-left !max-w-[360px]" aria-label="Filters" aria-hidden="true">
+    <div class="flex items-center justify-between px-5 h-14 border-b border-outline">
+      <h2 class="font-title text-title-lg">Filter By</h2>
+      <button type="button" data-close-filters class="icon-btn" aria-label="Close filters"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span></button>
+    </div>
+    <div id="filters-mobile" class="flex-1 overflow-y-auto px-5 py-5 flex flex-col gap-6"></div>
+    <div class="border-t border-outline p-4 grid grid-cols-2 gap-3 bg-surface-container">
+      <button type="button" data-clear-filters class="btn-secondary">Clear all</button>
+      <button type="button" data-close-filters id="filter-apply" class="btn-primary">Show results</button>
+    </div>
+  </aside>
+
+  <div id="site-footer"></div>
+</body>
+</html>

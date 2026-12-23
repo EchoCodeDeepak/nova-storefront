@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------
+   NOVA component layer — reusable building blocks shared by every page.
+   Edit here, then run `npm run build`.
+------------------------------------------------------------------- */
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-surface text-on-surface font-body antialiased; }
+  ::selection { @apply bg-primary-container text-on-primary-container; }
+  :focus-visible { outline: 2px solid #25483A; outline-offset: 2px; }
+  [hidden] { display: none !important; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  img { color: transparent; }
+}
+
+@layer components {
+  .material-symbols-outlined {
+    display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden;
+    white-space: nowrap; direction: ltr; vertical-align: middle; flex-shrink: 0;
+    font-variation-settings: 'FILL' 0, 'wght' 400;
+  }
+  .icon-fill { font-variation-settings: 'FILL' 1, 'wght' 400 !important; }
+
+  .container-page { @apply max-w-page w-full mx-auto px-4 md:px-page-margin; }
+
+  /* Buttons */
+  .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-label text-label-lg px-6 py-3 transition-colors duration-state-change ease-state-change disabled:opacity-50 disabled:cursor-not-allowed select-none; }
+  .btn-sm { @apply px-4 py-2; }
+  .btn-lg { @apply py-3.5; }
+  .btn-primary { @apply btn bg-primary text-on-primary hover:bg-secondary active:bg-secondary; }
+  .btn-secondary { @apply btn bg-surface-container-high text-on-surface border border-outline-strong hover:bg-surface; }
+  .btn-outline { @apply btn bg-surface-container text-on-surface border border-outline hover:border-primary hover:text-primary; }
+  .btn-ghost { @apply btn text-primary hover:bg-surface-container-high; }
+  .btn-accent { @apply btn bg-accent text-on-accent hover:brightness-95; }
+  .btn-link { @apply font-label text-label-sm text-primary underline underline-offset-4 hover:text-secondary; }
+  .icon-btn { @apply inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-high transition-colors duration-state-change; }
+
+  /* Form controls */
+  .field { @apply flex flex-col gap-1.5; }
+  .field-label { @apply font-label text-label-sm text-on-surface; }
+  .input { @apply w-full bg-surface border border-outline-strong rounded px-4 py-2.5 font-body text-body-md text-on-surface placeholder:text-muted-grey focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change; }
+  .input.is-invalid { @apply border-error focus:border-error focus:ring-error bg-error-container/40; }
+  .field-error { @apply font-label text-label-sm text-error flex items-center gap-1; }
+  .field-hint { @apply font-label text-label-sm text-on-surface-variant; }
+  .checkbox { @apply rounded-sm border-outline-strong text-primary focus:ring-primary; }
+  .radio { @apply border-outline-strong text-primary focus:ring-primary; }
+
+  /* Option tile (delivery, payment, address) */
+  .option-tile { @apply flex items-start gap-3 p-4 rounded-md border border-outline bg-surface cursor-pointer transition-colors duration-state-change hover:border-outline-strong; }
+  .option-tile:has(input:checked) { @apply border-2 border-primary bg-primary-container/50; padding: calc(1rem - 1px); }
+
+  /* Surfaces */
+  .card { @apply bg-surface-container border border-outline rounded-md; }
+  .panel { @apply bg-surface-container border border-outline rounded-lg p-6; }
+
+  /* Chips & badges */
+  .chip { @apply inline-flex items-center gap-1 px-3 py-1 rounded-full font-label text-label-sm; }
+  .chip-primary { @apply chip bg-primary-container text-on-primary-container; }
+  .chip-accent { @apply chip bg-accent text-on-accent; }
+  .chip-neutral { @apply chip bg-surface-container-high text-on-surface; }
+  .chip-warning { @apply chip bg-warning-container text-warning; }
+  .chip-error { @apply chip bg-error-container text-error; }
+  .pill-toggle { @apply px-4 py-2 rounded-full border border-outline bg-surface font-label text-label-sm text-on-surface transition-colors duration-state-change hover:border-outline-strong; }
+  .pill-toggle[aria-pressed='true'], .pill-toggle.is-active { @apply border-primary bg-primary-container text-on-primary-container; box-shadow: inset 0 0 0 1px #25483A; }
+
+  /* Typography helpers */
+  .eyebrow { @apply font-label text-label-sm uppercase tracking-[0.18em] text-accent-text; }
+  .h-display { @apply font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance; }
+  .h-page { @apply font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance; }
+  .h-section { @apply font-headline text-headline-lg-mobile md:text-headline-md text-on-surface; }
+  .prose-nova h2 { @apply font-headline text-headline-md text-on-surface mt-10 mb-3 scroll-mt-28; }
+  .prose-nova h3 { @apply font-title text-title-lg text-on-surface mt-6 mb-2; }
+  .prose-nova p, .prose-nova li { @apply font-body text-body-lg text-on-surface-variant text-pretty; }
+  .prose-nova p { @apply mb-4; }
+  .prose-nova ul { @apply list-disc pl-5 mb-4 space-y-1.5; }
+  .prose-nova a { @apply text-primary underline underline-offset-4; }
+
+  /* Navigation underline */
+  .nav-link { @apply font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change relative py-2; }
+  .nav-link.is-active { @apply text-primary underline underline-offset-4; }
+
+  /* Skeleton */
+  .skeleton { @apply relative overflow-hidden bg-surface-container-high rounded; }
+  .skeleton::after { content: ''; @apply absolute inset-0 -translate-x-full; background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent); animation: shimmer 1.4s infinite; }
+
+  /* Drawer / overlay */
+  .overlay { @apply fixed inset-0 bg-dark-brown/40 backdrop-blur-[2px] z-50 opacity-0 pointer-events-none transition-opacity duration-surface-enter; }
+  .overlay.is-open { @apply opacity-100 pointer-events-auto; }
+  .drawer { @apply fixed top-0 bottom-0 z-[60] bg-surface shadow-2xl flex flex-col transition-transform duration-surface-enter ease-surface-enter w-full max-w-[420px]; }
+  .drawer-right { @apply right-0 translate-x-full; }
+  .drawer-left { @apply left-0 -translate-x-full max-w-[340px]; }
+  .drawer.is-open { @apply translate-x-0; }
+
+  /* Accordion chevron */
+  details[open] > summary .chev { transform: rotate(180deg); }
+  .chev { @apply transition-transform duration-state-change; }
+
+  /* Status steps (tracking / checkout) */
+  .step-dot { @apply w-8 h-8 rounded-full flex items-center justify-center font-label text-label-sm border-2 border-outline bg-surface text-on-surface-variant shrink-0; }
+  .step-dot.is-done { @apply bg-primary border-primary text-on-primary; }
+  .step-dot.is-current { @apply border-primary text-primary bg-primary-container; }
+
+  /* Hide scrollbars on horizontal rails */
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+}
+
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

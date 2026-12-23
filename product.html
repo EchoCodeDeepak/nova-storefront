@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — NOVA Botanicals</title>
+  <meta name="description" content="Small-batch botanical essentials from NOVA, made in Mumbai.">
+  <meta name="theme-color" content="#19372D">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="product" data-nav="shop" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-6 md:py-12 flex flex-col gap-14 pb-28 lg:pb-16">
+    <!-- Rendered by pages.js → product() -->
+    <div id="pdp" class="flex flex-col gap-6">
+      <div class="skeleton h-4 w-64"></div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-7 skeleton h-[420px] md:h-[560px] rounded-lg"></div>
+        <div class="lg:col-span-5 flex flex-col gap-4"><div class="skeleton h-10 w-3/4"></div><div class="skeleton h-4 w-full"></div><div class="skeleton h-4 w-2/3"></div><div class="skeleton h-12 w-full rounded-full mt-6"></div></div>
+      </div>
+    </div>
+
+    <section id="reviews" class="border-t border-outline pt-10 flex flex-col gap-8 scroll-mt-28"></section>
+
+    <section class="border-t border-outline pt-10 flex flex-col gap-6">
+      <div class="flex items-end justify-between gap-4">
+        <h2 class="h-section">Pairs Well With</h2>
+        <a href="shop.html" class="btn-link">Shop all</a>
+      </div>
+      <div id="related-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+    </section>
+  </main>
+
+  <!-- Mobile sticky add-to-bag bar (appears when the main button scrolls away) -->
+  <div id="sticky-atc" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-surface-container border-t border-outline p-3 flex items-center gap-3 translate-y-full transition-transform duration-surface-enter ease-surface-enter shadow-[0_-8px_24px_-12px_rgba(53,47,42,0.25)]">
+    <img id="sticky-img" src="" alt="" class="w-11 h-12 rounded-sm object-cover border border-outline">
+    <div class="flex-1 min-w-0">
+      <p id="sticky-name" class="font-title text-title-md truncate"></p>
+      <p id="sticky-price" class="font-label text-label-sm text-on-surface-variant tabular-nums"></p>
+    </div>
+    <button id="sticky-add" type="button" class="btn-primary btn-sm">Add to Bag</button>
+  </div>
+
+  <div id="site-footer"></div>
+</body>
+</html>

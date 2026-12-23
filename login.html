@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — NOVA Botanicals</title>
+  <meta name="description" content="Sign in to your NOVA account.">
+  <meta name="theme-color" content="#19372D">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="login" data-nav="account" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-14">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-0 card overflow-hidden max-w-5xl mx-auto">
+      <!-- Brand panel -->
+      <div class="hidden lg:flex relative flex-col justify-end min-h-[600px]">
+        <img src="assets/images/vetiver-neroli-body-oil-mood.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 via-secondary/30 to-transparent"></div>
+        <div class="relative p-10 flex flex-col gap-4 text-on-secondary">
+          <span class="font-headline text-headline-md tracking-widest uppercase">NOVA</span>
+          <p class="font-headline text-headline-md italic text-balance">“Slow rituals, kind ingredients, everyday calm.”</p>
+          <ul class="flex flex-col gap-2 font-body text-body-md">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-primary-container" aria-hidden="true">package_2</span>Track orders &amp; easy returns</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-primary-container" aria-hidden="true">favorite</span>Save your wishlist across devices</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-primary-container" aria-hidden="true">loyalty</span>Earn NOVA Circle reward points</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Form panel -->
+      <div class="p-6 sm:p-10 lg:p-12 flex flex-col gap-6 justify-center">
+        <!-- Sign in view -->
+        <div id="login-view" class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <h1 class="h-page">Welcome back</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Sign in to view orders, your wishlist and faster checkout.</p>
+          </div>
+
+          <div id="login-alert" hidden class="flex items-start gap-2 p-3 rounded bg-error-container text-error font-label text-label-lg" role="alert"></div>
+
+          <form id="login-form" class="flex flex-col gap-4" novalidate>
+            <div class="field"><label for="login-email" class="field-label">Email</label><input id="login-email" type="email" required autocomplete="email" placeholder="name@domain.in" class="input"></div>
+            <div class="field">
+              <div class="flex items-center justify-between"><label for="login-password" class="field-label">Password</label><button type="button" id="forgot-link" class="btn-link">Forgot password?</button></div>
+              <div class="relative">
+                <input id="login-password" type="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters" class="input pr-12">
+                <button type="button" data-toggle-password="login-password" class="absolute right-1 top-1/2 -translate-y-1/2 icon-btn w-9 h-9" aria-label="Show password"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span></button>
+              </div>
+            </div>
+            <label class="inline-flex items-center gap-2.5 cursor-pointer font-body text-body-md"><input type="checkbox" checked class="checkbox">Keep me signed in</label>
+            <button type="submit" class="btn-primary btn-lg w-full mt-1">Sign In</button>
+          </form>
+
+          <div class="flex items-center gap-3"><span class="flex-1 h-px bg-outline"></span><span class="font-label text-label-sm text-on-surface-variant">or</span><span class="flex-1 h-px bg-outline"></span></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button type="button" data-social class="btn-outline"><span class="font-title text-[15px]">G</span>Google</button>
+            <button type="button" data-social class="btn-outline"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">smartphone</span>Phone OTP</button>
+          </div>
+
+          <div class="rounded bg-surface-container-low border border-dashed border-outline-strong p-3 flex items-center justify-between gap-3">
+            <p class="font-label text-label-sm text-on-surface-variant">Just looking around? Try the demo account.</p>
+            <button type="button" id="demo-login" class="btn-ghost btn-sm shrink-0">Use demo</button>
+          </div>
+
+          <p class="font-body text-body-md text-on-surface-variant text-center">New to NOVA? <a href="register.html" class="text-primary font-medium underline underline-offset-4">Create an account</a></p>
+        </div>
+
+        <!-- Forgot password view -->
+        <div id="forgot-view" hidden class="flex flex-col gap-6">
+          <button type="button" id="back-to-login" class="btn-link self-start inline-flex items-center gap-1 no-underline"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>Back to sign in</button>
+          <div class="flex flex-col gap-2">
+            <h1 class="h-page">Reset password</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Enter the email you used to register and we’ll send you a reset link.</p>
+          </div>
+          <form id="forgot-form" class="flex flex-col gap-4" novalidate>
+            <div class="field"><label for="forgot-email" class="field-label">Email</label><input id="forgot-email" type="email" required placeholder="name@domain.in" class="input"></div>
+            <button type="submit" class="btn-primary btn-lg w-full">Send Reset Link</button>
+          </form>
+          <div id="forgot-success" hidden class="flex items-start gap-3 p-4 rounded-md bg-primary-container text-on-primary-container">
+            <span class="material-symbols-outlined icon-fill text-[22px]" aria-hidden="true">mark_email_read</span>
+            <p class="font-body text-body-md">Check your inbox — if an account exists for <b id="forgot-email-echo"></b>, a reset link is on its way. It expires in 30 minutes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

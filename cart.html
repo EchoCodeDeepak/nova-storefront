@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag — NOVA Botanicals</title>
+  <meta name="description" content="Review the items in your NOVA shopping bag.">
+  <meta name="theme-color" content="#19372D">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="cart" data-no-drawer="1" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-12 flex flex-col gap-8 pb-36 lg:pb-16">
+    <div class="flex flex-col gap-3">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-sm text-on-surface-variant">
+        <a href="index.html" class="hover:text-primary">Home</a><span aria-hidden="true">/</span><span class="text-on-surface" aria-current="page">Shopping Bag</span>
+      </nav>
+      <h1 class="h-page">Your Bag <span id="bag-count" class="font-body text-body-lg text-on-surface-variant"></span></h1>
+    </div>
+
+    <!-- Checkout progress -->
+    <ol class="hidden sm:flex items-center gap-3 font-label text-label-sm" aria-label="Checkout progress">
+      <li class="flex items-center gap-2 text-primary"><span class="step-dot is-current">1</span>Bag</li>
+      <li class="flex-1 h-px bg-outline max-w-24" aria-hidden="true"></li>
+      <li class="flex items-center gap-2 text-on-surface-variant"><span class="step-dot">2</span>Details &amp; Payment</li>
+      <li class="flex-1 h-px bg-outline max-w-24" aria-hidden="true"></li>
+      <li class="flex items-center gap-2 text-on-surface-variant"><span class="step-dot">3</span>Confirmation</li>
+    </ol>
+
+    <div id="cart-root"></div>
+
+    <section class="border-t border-outline pt-10 flex flex-col gap-6">
+      <h2 class="h-section">You May Also Like</h2>
+      <div id="upsell-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+    </section>
+  </main>
+
+  <!-- Mobile sticky checkout bar -->
+  <div id="cart-sticky" class="lg:hidden fixed bottom-0 inset-x-0 bg-surface-container border-t border-outline p-4 flex flex-col gap-2 z-30 shadow-[0_-8px_24px_-12px_rgba(53,47,42,0.25)]" hidden>
+    <div class="flex justify-between items-baseline"><span class="font-body text-body-md text-on-surface-variant">Total</span><span id="cart-sticky-total" class="font-headline text-headline-md tabular-nums"></span></div>
+    <a href="checkout.html" class="btn-primary btn-lg w-full"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>Proceed to Checkout</a>
+  </div>
+
+  <div id="site-footer"></div>
+</body>
+</html>

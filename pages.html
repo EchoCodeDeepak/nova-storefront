@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Pages — NOVA Storefront Template</title>
+  <meta name="description" content="Index of every screen in the NOVA e-commerce UI template.">
+  <meta name="theme-color" content="#19372D">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="pages" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-12 flex flex-col gap-10">
+    <div class="flex flex-col gap-3 border-b border-outline pb-6">
+      <span class="eyebrow">UI template · 23 screens</span>
+      <h1 class="h-page">All Pages</h1>
+      <p class="font-body text-body-md text-on-surface-variant max-w-2xl">Every screen in the NOVA storefront. All pages are fully responsive — resize your browser or open on a phone to see the mobile layouts (sticky add-to-bag, mobile cart &amp; checkout bars, drawer navigation).</p>
+      <div class="flex flex-wrap gap-2 pt-1">
+        <span class="chip-primary"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">key</span>Demo login: any email + 6-char password</span>
+        <span class="chip-primary"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">sell</span>Coupons: NOVA10 · WELCOME200</span>
+        <button type="button" id="reset-demo" class="chip-neutral hover:bg-outline"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">restart_alt</span>Reset demo data</button>
+      </div>
+    </div>
+      <section class="flex flex-col gap-4">
+        <h2 class="h-section">Shopping</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="index.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Homepage</span><span class="font-body text-body-md text-on-surface-variant">Hero, collections, bestsellers, story, reviews, newsletter</span><span class="font-mono text-mono-sm text-muted-grey">index.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="shop.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">storefront</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">All Products</span><span class="font-body text-body-md text-on-surface-variant">Sidebar filters, sort, active chips, mobile filter drawer</span><span class="font-mono text-mono-sm text-muted-grey">shop.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="category.html?c=skin" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">category</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Category Listing</span><span class="font-body text-body-md text-on-surface-variant">Category hero, sub-nav pills, in-stock toggle</span><span class="font-mono text-mono-sm text-muted-grey">category.html?c=skin</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="search.html?q=candle" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Search Results</span><span class="font-body text-body-md text-on-surface-variant">Live search overlay, category refinement, sort</span><span class="font-mono text-mono-sm text-muted-grey">search.html?q=candle</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="search.html?q=xyz" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">search_off</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Search — No Results</span><span class="font-body text-body-md text-on-surface-variant">Empty state with suggestions &amp; recommendations</span><span class="font-mono text-mono-sm text-muted-grey">search.html?q=xyz</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="product.html?id=vetiver-neroli-body-oil" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">spa</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Product Details</span><span class="font-body text-body-md text-on-surface-variant">Gallery, variants, qty, pincode check, reviews, sticky mobile bar</span><span class="font-mono text-mono-sm text-muted-grey">product.html?id=vetiver-neroli-body-oil</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="product.html?id=home-scent-duo" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Product — Sold Out</span><span class="font-body text-body-md text-on-surface-variant">Out-of-stock state with back-in-stock alert</span><span class="font-mono text-mono-sm text-muted-grey">product.html?id=home-scent-duo</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="wishlist.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Wishlist</span><span class="font-body text-body-md text-on-surface-variant">Saved items, add all to bag, share</span><span class="font-mono text-mono-sm text-muted-grey">wishlist.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+      <section class="flex flex-col gap-4">
+        <h2 class="h-section">Checkout</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="cart.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Shopping Cart</span><span class="font-body text-body-md text-on-surface-variant">Qty stepper, undo remove, coupon (try NOVA10), free-shipping bar</span><span class="font-mono text-mono-sm text-muted-grey">cart.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="checkout.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">lock</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Checkout</span><span class="font-body text-body-md text-on-surface-variant">Validation, delivery &amp; payment methods, gift note, mobile summary</span><span class="font-mono text-mono-sm text-muted-grey">checkout.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="order-success.html?id=NV-2026-5127" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">check_circle</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Order Success</span><span class="font-body text-body-md text-on-surface-variant">Confirmation, next steps, order summary</span><span class="font-mono text-mono-sm text-muted-grey">order-success.html?id=NV-2026-5127</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+      <section class="flex flex-col gap-4">
+        <h2 class="h-section">Account</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="login.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">login</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Login</span><span class="font-body text-body-md text-on-surface-variant">Show/hide password, forgot password, demo account</span><span class="font-mono text-mono-sm text-muted-grey">login.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="register.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">person_add</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Registration</span><span class="font-body text-body-md text-on-surface-variant">Inline validation, password strength meter</span><span class="font-mono text-mono-sm text-muted-grey">register.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="account.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Customer Dashboard</span><span class="font-body text-body-md text-on-surface-variant">Overview, stats, recent orders, addresses, profile</span><span class="font-mono text-mono-sm text-muted-grey">account.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="orders.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">package_2</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">My Orders</span><span class="font-body text-body-md text-on-surface-variant">Status filters, search, buy again</span><span class="font-mono text-mono-sm text-muted-grey">orders.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="order-details.html?id=NV-2026-5127" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Order Details</span><span class="font-body text-body-md text-on-surface-variant">Progress timeline, invoice, cancel / return</span><span class="font-mono text-mono-sm text-muted-grey">order-details.html?id=NV-2026-5127</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="track-order.html?id=NV-2026-5127" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_shipping</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Order Tracking</span><span class="font-body text-body-md text-on-surface-variant">Public tracking with courier timeline</span><span class="font-mono text-mono-sm text-muted-grey">track-order.html?id=NV-2026-5127</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+      <section class="flex flex-col gap-4">
+        <h2 class="h-section">Information</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="about.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">info</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">About Us</span><span class="font-body text-body-md text-on-surface-variant">Brand story, values, process, founder quote</span><span class="font-mono text-mono-sm text-muted-grey">about.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="contact.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">mail</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Contact Us</span><span class="font-body text-body-md text-on-surface-variant">Channels, validated form, map &amp; studio hours</span><span class="font-mono text-mono-sm text-muted-grey">contact.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="faq.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">help</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">FAQ</span><span class="font-body text-body-md text-on-surface-variant">Searchable, grouped accordions</span><span class="font-mono text-mono-sm text-muted-grey">faq.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="privacy.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">shield</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Privacy Policy</span><span class="font-body text-body-md text-on-surface-variant">Long-form legal with sticky table of contents</span><span class="font-mono text-mono-sm text-muted-grey">privacy.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="terms.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">gavel</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">Terms &amp; Conditions</span><span class="font-body text-body-md text-on-surface-variant">Long-form legal with sticky table of contents</span><span class="font-mono text-mono-sm text-muted-grey">terms.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="404.html" class="card p-5 flex items-start gap-4 hover:border-primary hover:shadow-[0_12px_32px_-12px_rgba(53,47,42,0.25)] transition-all group">
+            <span class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">error</span></span>
+            <span class="flex-1 flex flex-col gap-1"><span class="font-title text-title-md group-hover:text-primary">404 Not Found</span><span class="font-body text-body-md text-on-surface-variant">Friendly error with search</span><span class="font-mono text-mono-sm text-muted-grey">404.html</span></span>
+            <span class="material-symbols-outlined text-[20px] text-primary opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

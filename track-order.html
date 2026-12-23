@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Your Order — NOVA Botanicals</title>
+  <meta name="description" content="Track the delivery status of your NOVA order.">
+  <meta name="theme-color" content="#19372D">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=block">
+  <link rel="stylesheet" href="assets/css/nova.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+</head>
+<body data-page="track" class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1 container-page py-8 md:py-14 flex flex-col gap-8">
+    <div class="max-w-3xl w-full mx-auto flex flex-col gap-8">
+      <div class="flex flex-col gap-3 text-center items-center">
+        <span class="w-14 h-14 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-[28px]" aria-hidden="true">local_shipping</span></span>
+        <h1 class="h-page">Track Your Order</h1>
+        <p class="font-body text-body-md text-on-surface-variant max-w-md">Enter your order number and the email or phone used at checkout. You’ll find the order number in your confirmation email.</p>
+      </div>
+
+      <form id="track-form" class="panel grid grid-cols-1 sm:grid-cols-5 gap-4 items-start" novalidate>
+        <div class="field sm:col-span-2"><label for="track-id" class="field-label">Order number</label><input id="track-id" type="text" required placeholder="NV-2026-5127" pattern="^[Nn][Vv]-\d{4}-\d{4}$" data-pattern="Format: NV-2026-1234" class="input uppercase tabular-nums"></div>
+        <div class="field sm:col-span-2"><label for="track-contact" class="field-label">Email or phone</label><input id="track-contact" type="text" required placeholder="name@domain.in" class="input"></div>
+        <div class="sm:col-span-1 sm:pt-[22px]"><button type="submit" class="btn-primary w-full">Track</button></div>
+        <p class="sm:col-span-5 font-label text-label-sm text-on-surface-variant -mt-1">Demo: try <button type="button" class="text-primary underline underline-offset-4" data-demo-track="NV-2026-5127">NV-2026-5127</button> (in transit), <button type="button" class="text-primary underline underline-offset-4" data-demo-track="NV-2026-5390">NV-2026-5390</button> or <button type="button" class="text-primary underline underline-offset-4" data-demo-track="NV-2026-4812">NV-2026-4812</button>.</p>
+      </form>
+
+      <div id="track-result" aria-live="polite"></div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <a href="faq.html" class="card p-5 flex flex-col gap-2 hover:border-primary transition-colors"><span class="material-symbols-outlined text-primary" aria-hidden="true">help</span><span class="font-title text-title-md">Delivery FAQs</span><span class="font-body text-body-md text-on-surface-variant">Timelines, couriers &amp; more</span></a>
+        <a href="contact.html" class="card p-5 flex flex-col gap-2 hover:border-primary transition-colors"><span class="material-symbols-outlined text-primary" aria-hidden="true">support_agent</span><span class="font-title text-title-md">Talk to us</span><span class="font-body text-body-md text-on-surface-variant">Mon–Sat, 10am – 7pm</span></a>
+        <a href="orders.html" class="card p-5 flex flex-col gap-2 hover:border-primary transition-colors"><span class="material-symbols-outlined text-primary" aria-hidden="true">package_2</span><span class="font-title text-title-md">My Orders</span><span class="font-body text-body-md text-on-surface-variant">Sign in to see all orders</span></a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
